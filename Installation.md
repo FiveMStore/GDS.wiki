@@ -1,5 +1,5 @@
 # Welcome to the installation page of Guardian Defence System.
-Today you will learn how to install GDS. It's very simple but you must follow the right steps in order to let it work properly.
+Today you will learn how to install GDS. It's very simple but you must follow the right steps to let it work properly.
 
 ## Required Installation
 ### Step 1.
@@ -90,3 +90,17 @@ dependencies {
 	'es_extended'
 }
 ```
+
+### Step 2.
+Make sure you enable the ESX setting in ```Config_ESX.lua```
+
+**Example:**
+```lua
+Config_ESX.ESX = {
+	Enabled = true,
+	Mode = 'DEFAULT'
+}
+```
+
+### Step 3. _(Optional)_
+Feel free to change the settings in the ESX config to your desired values.
