@@ -33,3 +33,20 @@ Config.UpdateReminder = true -- This will send an embedded message to the "Updat
 
 Config.ReportSystem = true
 ```
+
+## Step 6.
+Remove these lines in the old ```config.lua```.
+```lua
+Config.ESX = {
+	Enabled = false, -- Enable this if you're using ESX.
+	Mode = 'DEFAULT' -- Do not change this.
+}
+
+Config.AntiWeaponSpawn = { -- [STABLE] [ESX ONLY] This sends a message to discord if someone is using a weapon that has not been bought but spawned in.
+	Enabled = false,
+	Webhook = 'YOUR WEBHOOK HERE' -- Add a custom discord webhook here if you would like to separate the messages.
+}
+```
+
+## Step 7.
+You're all set! There's no need to replace anything, you don't have to import the SQL.sql since there's no update yet.
