@@ -18,6 +18,20 @@ Config.whitelist = {
 	'discord:317703882371235840'
 }
 ```
+
+### Step 3.
+Add the resource to your server.cfg.
+
+**Example:**
+```lua
+start GDS_AntiCheat
+```
+
+### Step 4.
+Make sure you've access to GDS and you're good to go! Don't have access? Please contact us on Discord: **Solution Beast#0001** or via email: [info@fivemstore.nl](mailto:info@fivemstore.nl).
+
+<br></br>
+<br></br>
 ## ESX Installation
 Are you using ESX? Please follow this tutorial too if you're using ESX.
 
