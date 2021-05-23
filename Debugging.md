@@ -18,7 +18,7 @@ Make sure you imported the .SQL in your database. You can check this by searchin
 ![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Tables.png)
 
 ## Step 4.
-Restart your server, and check if Guardian Defence System starts now. Still, having issues? Please check your console, if your console looks similar to the image below then you made a mistake in one of your configurations, and you DID NOT follow all steps. Not having issues, then you can skip this step!
+Restart your server, and check if Guardian Defence System starts now. Still, having issues? Please check your console, if your console looks similar to the image below then you made a mistake in one of your configurations, and you DID NOT follow all steps. Please follow **Step 1** correctly! Not having an issue like in the screenshot below, then you can skip this step!
 
 ![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Error.png)
 
