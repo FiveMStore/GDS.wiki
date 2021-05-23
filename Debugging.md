@@ -11,3 +11,16 @@ start mysql_async
 start GDS_AntiCheat
 ```
 Please do NOT copy this and paste it directly into your server.cfg
+
+## Step 3.
+Make sure you imported the .SQL in your database. You can check this by searching up these tables in your database:
+
+![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Tables.png)
+
+## Step 4.
+Restart your server, and check if Guardian Defence System starts now. Still, having issues? Please check your console, if your console looks similar to the image below then you made a mistake in one of your configurations, and you DID NOT follow all steps. Not having issues, then you can skip this step!
+
+![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Error.png)
+
+## Step 5.
+Well if you made it to this step, it should work. If it's still not working and you've followed every single step please contact Solution Beast#0001 on Discord.
