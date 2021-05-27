@@ -23,4 +23,9 @@ Restart your server, and check if Guardian Defence System starts now. Still, hav
 ![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Error.png)
 
 ## Step 5.
+If you're getting this kind of errors like in the image below, make sure you're are running on the latest artifact. Please visit https:// if you don't know what version you're running.
+
+![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Spam_Errors.png)
+
+## Step 6.
 Well if you made it to this step, it should work. If it's still not working and you've followed every single step please contact Solution Beast#0001 on Discord.
