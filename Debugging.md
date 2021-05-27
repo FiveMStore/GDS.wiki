@@ -23,7 +23,7 @@ Restart your server, and check if Guardian Defence System starts now. Still, hav
 ![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Error.png)
 
 ## Step 5.
-If you're getting this kind of errors like in the image below, make sure you're are running on the latest artifact. Please visit https:// if you don't know what version you're running.
+If you're getting this kind of errors like in the image below, make sure you're are running on the latest artifact. Please visit https://github.com/FiveMStore/GDS/wiki/Artifacts-Version if you don't know what version you're running.
 
 ![](https://www.fivemstore.nl/extra_images/GDS_AntiCheat_Spam_Errors.png)
 
