@@ -1,4 +1,3 @@
-# Credits
 Thanks to all people that joined the BETA program of Guardian Defence System.
 
 ### Special thanks to:
